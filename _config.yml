@@ -1,6 +1,7 @@
 title: Russell Vaccaro
 description: Notes on technical go-to-market, startups, performance, and deliberate practice.
 url: "https://russvaccaro.com"
+lab_url: "https://lab.russvaccaro.com"
 theme: minima
 lang: en-US
 timezone: Etc/UTC
@@ -16,11 +17,11 @@ plugins:
 
 header_pages:
   - about.md
-  - reading.md
   - projects.md
-  - writing.md
 
 exclude:
   - Gemfile
   - Gemfile.lock
   - README.md
+  - AGENTS.md
+  - tests

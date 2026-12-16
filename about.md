@@ -21,7 +21,7 @@ point of view grounded in how a customer operates.
 ## Why this site exists
 
 This site is a home for concise writing about technical GTM. The
-[Lab](https://lab.russvaccaro.com/) is where I turn those ideas into small,
+[Lab]({{ site.lab_url }}/) is where I turn those ideas into small,
 practical tools.
 
 ## Get in touch

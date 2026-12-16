@@ -9,5 +9,5 @@ permalink: /writing/
 - [{{ post.title }}]({{ post.url | relative_url }}) — {{ post.date | date: "%B %-d, %Y" }}
 {% endfor %}
 {% else %}
-There are no published articles in the collection.
+For notes on what I built and learned, see [Projects]({{ "/projects/" | relative_url }}).
 {% endif %}
