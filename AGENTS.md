@@ -10,15 +10,18 @@
 
 - This is a deliberately small static site built by GitHub Pages with Jekyll and the Minima theme.
 - The `github-pages` gem supplies the GitHub Pages-compatible dependency set. Jekyll Feed and SEO Tag are enabled in `_config.yml`.
-- There are no repository-owned layouts, includes, assets, CSS, JavaScript, or Actions workflows. Pages use Minima's `page` layout; do not assume theme internals are locally editable.
+- Minima supplies the page and post templates. The local default layout and header/footer includes load the shared site styles, prose styles, theme script, SEO tags and feed. Navigation works without JavaScript.
 - Prefer Markdown, standard Jekyll features, existing Minima configuration, and only minimal HTML/CSS when a requested result requires it.
 - Do not introduce a JavaScript framework, component library, database, server infrastructure, client state management, or extra build tooling for ordinary site work. Simplicity is a feature.
 
 ## Repository map
 
-- `_config.yml`: canonical URL, site metadata, plugins, writing permalink pattern, and Minima header navigation.
+- `_config.yml`: canonical URL, site metadata, plugins, writing permalink pattern, Lab origin and header pages.
+- `_data/projects.yml` supplies the featured list on the homepage and all of `projects.md`. Use canonical Lab paths with trailing slashes.
+- Keep `assets/site.css`, `assets/theme.js` and `favicon.svg` aligned with the Lab copies listed in the README.
+- `tests/smoke.py` verifies the built site in Chromium.
 - `index.md`: home page at `/`.
-- `about.md`, `reading.md`, `writing.md`: primary pages at `/about/`, `/reading/`, and `/writing/`.
+- `about.md`, `reading.md`, `writing.md`: published pages at `/about/`, `/reading/`, and `/writing/`.
 - `writing.md`: Liquid-generated list of posts, newest first according to Jekyll's `site.posts` ordering.
 - `404.md`: custom `/404.html` page.
 - `_posts/`: create this directory when publishing the first article; it does not currently exist.
@@ -30,7 +33,7 @@
 - Root pages are Markdown files with YAML front matter. Existing pages use `layout: page`, `title`, and an explicit `permalink`; some also provide `description`.
 - Add articles as `_posts/YYYY-MM-DD-title.md` with valid front matter, including a real owner-supplied title and date. The configured post URL is `/writing/:title/`.
 - `writing.md` already discovers `site.posts`; do not maintain a second manual post index.
-- Header navigation is deliberately ordered as About, Reading Log, Writing through `header_pages` in `_config.yml`. The home page is reached through the Minima site title rather than a separate header entry.
+- The header includes About and Projects from `header_pages`, a conditional Writing link when posts exist, and a Lab link. The brand links home. Preserve direct access to Reading and Writing even when absent from the header.
 - Use Jekyll's `relative_url` filter for internal links, following `writing.md`, `reading.md`, and `404.md`.
 - Preserve the lightweight Markdown structure and the existing direct, first-person voice. Reading entries should follow the commented templates in `reading.md` when the owner supplies the facts.
 
@@ -42,7 +45,7 @@
 
 ## Design and implementation preferences
 
-- Preserve Minima's restrained default presentation and the site's current text-first design unless a task explicitly requests a visual change.
+- Preserve the restrained, text-first presentation shared with the Lab unless a task explicitly requests a visual change.
 - Extend existing Markdown, front-matter, and Liquid patterns before adding custom files. Add the smallest amount of HTML or CSS needed rather than importing an unrelated design system.
 - Keep changes narrowly scoped. Avoid opportunistic rewrites, dependency additions, new automation, or abstractions that a small static site does not need.
 

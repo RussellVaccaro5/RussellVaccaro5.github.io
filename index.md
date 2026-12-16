@@ -10,7 +10,7 @@ startups, and deliberate practice in sales.
 
 [LinkedIn](https://www.linkedin.com/in/russellvaccaro/) ·
 [Email](mailto:russ@vaccaro.io) ·
-[Explore the Lab](https://lab.russvaccaro.com/)
+[Explore the Lab]({{ site.lab_url }}/)
 
 ## What I focus on
 
@@ -21,11 +21,10 @@ startups, and deliberate practice in sales.
 
 ## Selected projects
 
-I use the [Lab](https://lab.russvaccaro.com/) to build focused browser tools for
+I use the [Lab]({{ site.lab_url }}/) to build focused browser tools for
 sales practice, account strategy, learning, and personal knowledge management.
 
-- [Interview Drill](https://lab.russvaccaro.com/interview-drill/) — structured practice for sharper interview answers
-- [MEDDPPICC Scorecard](https://lab.russvaccaro.com/meddppicc-scorecard/) — a practical way to inspect qualification gaps
-- [Account POV Builder](https://lab.russvaccaro.com/account-pov-builder/) — a guided workflow for developing an account point of view
-
+{% assign featured = site.data.projects | where: "featured", true %}
+{% for project in featured %}- [{{ project.name }}]({{ site.lab_url }}{{ project.path }}) — {{ project.summary }}
+{% endfor %}
 [See all projects]({{ "/projects/" | relative_url }})

@@ -1,0 +1,70 @@
+- name: Interview Drill
+  path: /sales/interview/
+  summary: Structured practice for sharper interview answers.
+  featured: true
+  problem: >-
+    Interview practice can be unstructured, making it hard to improve a
+    specific answer through repetition.
+  built: >-
+    A focused drill for practicing interview responses.
+  learned: >-
+    A narrow practice loop makes it easier to repeat, review, and refine
+    an answer than a broad preparation checklist.
+
+- name: Local Scratchpad
+  path: /tools/scratchpad/
+  problem: >-
+    Daily notes need a low-friction home without turning every thought
+    into a document-management task.
+  built: >-
+    A local scratchpad organized around daily pages.
+  learned: >-
+    Reducing setup and navigation matters as much as adding features to
+    a tool meant for everyday capture.
+
+- name: Learning Cards
+  path: /learning/
+  problem: >-
+    Saving information is not the same as being able to recall it.
+  built: >-
+    A card-based workflow for revisiting material over time.
+  learned: >-
+    A useful learning tool should make retrieval practice simple, not
+    just make storage convenient.
+
+- name: Reading Explorer
+  path: /reading/
+  problem: >-
+    A chronological reading list makes it difficult to explore themes
+    and connections across books.
+  built: >-
+    An interactive way to browse a reading log.
+  learned: >-
+    Structured metadata becomes valuable when the interface helps turn
+    it into useful paths for exploration.
+
+- name: MEDDPICC Scorecard
+  path: /sales/meddpicc/
+  summary: A practical way to inspect qualification gaps.
+  featured: true
+  problem: >-
+    A qualification framework is less useful when gaps remain implicit
+    or are discussed only from memory.
+  built: >-
+    A scorecard that makes MEDDPICC coverage visible and reviewable.
+  learned: >-
+    The value of a score is the conversation it creates about evidence,
+    risk, and the next action—not the number alone.
+
+- name: Account POV Builder
+  path: /sales/pov-builder/
+  summary: A guided workflow for developing an account point of view.
+  featured: true
+  problem: >-
+    Account research can accumulate facts without producing a clear,
+    customer-relevant point of view.
+  built: >-
+    A guided workflow for organizing research into an account POV.
+  learned: >-
+    Constraints and prompts help separate a useful commercial thesis
+    from a generic company summary.

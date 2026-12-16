@@ -2,24 +2,18 @@
 layout: page
 title: Reading Log
 permalink: /reading/
-description: Books I'm reading and Why
+description: Reading notes and the searchable catalog.
 ---
 
-## Currently reading
-
-_I'll add the first entry here._
+[Browse the Reading Explorer]({{ site.lab_url }}/reading/) to search the catalog by author, topic, or title.
 
 <!--
-Replace the italic line above with one row per book. Keep the separator row.
+Add a Currently reading section with one row per book. Keep the separator row.
 
 | Book | Author | Why I'm reading it |
 |---|---|---|
 | *Book Title* | Author Name | One sentence on the question or skill you are exploring. |
 -->
-
-## Finished in 2026
-
-_Finished books and notes will appear here._
 
 <!--
 COPY THIS BLOCK FOR EACH FINISHED BOOK, THEN DELETE THIS COMMENT WRAPPER.
